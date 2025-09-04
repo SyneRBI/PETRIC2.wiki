@@ -10,6 +10,6 @@
 * An example repository on GitHub with an implementation of a reference algorithm will be provided
 * Make sure your algorithm is the fastest to reach our target image quality
 * Win cash prizes
-* Time frame: 1 November 2025 - 1 March 2026
+* Time frame: 1 November 2025 - Mid February 2026
 
 More detailed information will follow soon! In the meantime check out our previous challenge [PETRIC](https://github.com/SyneRBI/PETRIC).
