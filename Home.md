@@ -9,7 +9,7 @@
 * Phantom data with low count levels from different scanners are available for development
 * An example repository on GitHub with an implementation of a reference algorithm will be provided
 * Make sure your algorithm is the fastest to reach our target image quality
-* Win cash prizes at the Symposium on AI & Reconstruction for Biomedical Imaging (https://www.ccpsynerbi.ac.uk/events/airbi/)
+* Win cash prizes at the Symposium on [AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/)
 * Time frame: 15 November 2025 - 15 February 2026
 
 
@@ -21,7 +21,7 @@ In the spirit of open science, all competitors who want to win cash prizes must 
 
 ### Awards
 
-The 3 teams that obtain the highest ranking will be announced as part of the Symposium on AI & Reconstruction for Biomedical Imaging taking place from 9 – 10 March 2026 in London (https://www.ccpsynerbi.ac.uk/events/airbi/). All participants of PETRIC2 will be invited to submit an abstract at the beginning of December 2025 and will then have the opportunity to present their work at the Symposium. More information on the abstract and possible travel stipends will follow soon.
+The 3 teams that obtain the highest ranking will be announced as part of the [Symposium on AI & Reconstruction for Biomedical Imaging taking place from 9 – 10 March 2026 in London](https://www.ccpsynerbi.ac.uk/events/airbi/). All participants of PETRIC2 will be invited to submit an abstract at the beginning of December 2025 and will then have the opportunity to present their work at the Symposium. More information on the abstract and possible travel stipends will follow soon.
 
 In addition, the highest ranked 3 teams that provide an open-source solution will get a monetary award for the whole group:
 
@@ -31,7 +31,7 @@ In addition, the highest ranked 3 teams that provide an open-source solution wil
 
 ### Data
 
-For this challenge we will reuse the data from [PETRIC](https://github.com/SyneRBI/PETRIC/wiki). This time round PET sinogram data will be created from fewer counts which means your algorithm will have to cope with more noise in the data. To create the low-count data sets from the existing data we created new noise realisation based on sinogram bootstrapping. The scaling factors of the noise were selected to achieve comparably noisy images using a simple OSEM reconstruction. Information on the bootstrapping can be found [here] (https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/noise_bootstrap.py) and the scripts we used to evaluate the images are [here] (https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/data_QC.py). 
+For this challenge we will reuse the data from [PETRIC](https://github.com/SyneRBI/PETRIC/wiki). This time round PET sinogram data will be created from fewer counts which means your algorithm will have to cope with more noise in the data. To create the low-count data sets from the existing data we created new noise realisation based on sinogram bootstrapping. The scaling factors of the noise were selected to achieve comparably noisy images using a simple OSEM reconstruction. Information on the bootstrapping can be found [here](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/noise_bootstrap.py) and the scripts we used to evaluate the images are [here](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/data_QC.py). 
 
 At the start of the challenge, we will provide example data of a small set of phantoms for participants to use for the development of their methods. The data used for the actual competition and scoring of the different algorithms will be acquired after the end of the challenge at different sites including both Siemens and GE clinical scanners. This minimizes the bias towards a certain vendor or scanner model. In addition, this ensures that also groups involved in the organisation of the challenge can participate because at the time of the challenge, nobody has access to the final ground truth data. 
 
