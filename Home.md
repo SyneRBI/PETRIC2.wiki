@@ -15,7 +15,7 @@
 More detailed information will follow soon! In the meantime check out our previous challenge [PETRIC](https://github.com/SyneRBI/PETRIC).
 
 
-Please ignore anything below this line.
+***Please ignore anything below this line.***
 
 ------------------
 
