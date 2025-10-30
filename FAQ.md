@@ -1,6 +1,6 @@
 ## SIRF, STIR and CIL versions etc
 
-See [our README](https://github.com/SyneRBI/PETRIC?tab=readme-ov-file#organiser-setup) for instructions.
+See [our README](https://github.com/SyneRBI/PETRIC2?tab=readme-ov-file#organiser-setup) for instructions.
 
 ## Metrics
 
