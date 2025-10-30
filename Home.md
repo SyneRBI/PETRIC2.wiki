@@ -75,9 +75,7 @@ Each tag in your repository must contain:
   + Author(s) & affiliation(s)
   + Brief description of your algorithm.
 
-During the challenge, your pushed code will be automatically run and results will be posted on the public [leaderboard]. This also allows you to troubleshoot your code. If you discover problems with our set-up, please [create an "Issue"](https://github.com/SyneRBI/PETRIC2/issues)
-
-[leaderboard]: will start soon
+During the challenge, your pushed code will be automatically run and results will be posted on the public leaderboard (link to be announced). This also allows you to troubleshoot your code. If you discover problems with our set-up, please [create an "Issue"](https://github.com/SyneRBI/PETRIC2/issues)
 
 ### Computational Resources
 
@@ -91,9 +89,9 @@ Among all entries we will determine the fastest algorithm to reach target image 
 
 The optimisation problem is a maximum a-posteriori estimate (MAP) using the smoothed relative difference prior (RDP), i.e.
 
-$$\widehat{x} = \underset{x \in C}{\arg\max}{\ L(x) - R(x)}$$
+$$\widehat{x} = \underset{x \in C}{\arg\max}{\ L(x) - \beta R(x)}$$
 
-where the constraint set $C$ is defined as $x \in C$ iff $x_i \geq 0$ if $i \in M$ and $0$ otherwise for some mask $M$ provided. Note that SIRF defines the objective function as above, but CIL algorithms minimise a function. The log-likelihood (up to terms independent of the image) is
+where the constraint set $C$ is defined as $x \in C$ iff $x_i \geq 0$ if $i \in M$ and $0$ otherwise for some mask $M$ provided. $\beta > 0$ is the regularization parameter given for each data set. Note that SIRF defines the objective function as above, but CIL algorithms minimise a function. The log-likelihood (up to terms independent of the image) is
 
 $$L( \mathbf{y}; \widehat{\mathbf{y}} ) = \sum_{k}{y_{k}\log{\widehat{y}_k}-\widehat{y}_k} $$
 
