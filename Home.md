@@ -35,7 +35,7 @@ For this challenge we will reuse the data from [PETRIC](https://github.com/SyneR
 
 At the start of the challenge, we will provide example data of a small set of phantoms for participants to use for the development of their methods. The data used for the actual competition and scoring of the different algorithms will be acquired after the end of the challenge at different sites including both Siemens and GE clinical scanners. This minimizes the bias towards a certain vendor or scanner model. In addition, this ensures that also groups involved in the organisation of the challenge can participate because at the time of the challenge, nobody has access to the final ground truth data. 
 
-**We welcome sites to provide acquired raw data for the final testing** (together with Regions of Interest) in order to enlarge the database, see the [[dedicated page with more information | Information-for-contributors-of-phantom-data-for-PETRIC2]]. All phantom data will be made publicly available after the challenge. Participants are free to test their algorithms on additional datasets, for instance those available at the [Zenodo SyneRBI Community](https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest). Due to difficulties with organising data sharing agreements, we will not include patient data in the current challenge.
+**We welcome sites to provide acquired raw data for the final testing** (together with Regions of Interest) in order to enlarge the database, see the [[dedicated page with more information | Information-for-contributors-of-phantom-data-for-PETRIC]]. All phantom data will be made publicly available after the challenge. Participants are free to test their algorithms on additional datasets, for instance those available at the [Zenodo SyneRBI Community](https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest). Due to difficulties with organising data sharing agreements, we will not include patient data in the current challenge.
 
 ### Timeline
 
@@ -55,9 +55,10 @@ The spirit of the competition is that the algorithm is a general-purpose algorit
 
 ## Detail on example script, submission procedure and metrics
 
-### Example repository
+### Examples
 
-We will provide an example repository on GitHub with an implementation of a LBFGSB-PC algorithm [5]. This example can be used as a template for your own modifications and give some indication of how fast your own algorithm is. A Docker container with all installed code will also be made available.
+We provide several examples in https://github.com/SyneRBI/PETRIC2/ called `main_*.py` (note that `main_OSEM.py` would clearly not converge
+to the required MAP solution). These examples can be used as a template for your own modifications and give some indication of how fast your own algorithm is. In addition, you could check the submissions to PETRIC1, more information is on the [PETRIC1](https://github.com/SyneRBI/PETRIC/wiki). A Docker container with all installed code will also be made available. 
 
 ### Submission via GitHub
 
@@ -161,7 +162,7 @@ where:
 
 ## Reference algorithm
 
-As our reference algorithm we use a preconditioned limited-memory Broyden-Fletcher-Goldfarb-Shanno with boundary constraints (LBFGSB-PC) method. This converges to the solution of the MAP reconstruction problem but unfortunately can require a high number of iterations. An example demonstrating PET image reconstruction with LBFGSB-PC using SIRF can be found in this [notebook](https://github.com/SyneRBI/SIRF-Contribs/blob/master/src/notebooks/LBFGSPC_illustration.ipynb).
+As our reference algorithm we use a preconditioned limited-memory Broyden-Fletcher-Goldfarb-Shanno with boundary constraints (LBFGSB-PC) method. This converges to the solution of the MAP reconstruction problem but unfortunately can require a high number of iterations. An example demonstrating PET image reconstruction with LBFGSB-PC using SIRF can be found in this [notebook](https://github.com/SyneRBI/SIRF-Contribs/blob/master/src/notebooks/LBFGSBPC_illustration.ipynb).
 
 ## Example submission
 
