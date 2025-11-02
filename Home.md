@@ -36,7 +36,7 @@ In keeping with the principles of open science, participants who wish to be elig
 
 **Awards**
 
-The three highest-ranked teams in the PETRIC2 Challenge will be announced during the [Symposium on AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/)(), which will take place in London from 9–10 March 2026. All participants will be invited to submit an abstract in early December 2025 and will have the opportunity to present their work at the Symposium. Additional details about abstract submission guidelines and potential travel stipends will be provided closer to the date.
+The three highest-ranked teams in the PETRIC2 Challenge will be announced during the [Symposium on AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/), which will take place in London from 9–10 March 2026. All participants will be invited to submit an abstract in early December 2025 and will have the opportunity to present their work at the Symposium. Additional details about abstract submission guidelines and potential travel stipends will be provided closer to the date.
 
 In addition, the top three teams that release their solutions as open source will each receive a monetary award distributed to the entire team:
 
@@ -45,6 +45,7 @@ In addition, the top three teams that release their solutions as open source wil
 3. £150
 
 **Data**
+
 For PETRIC2, the challenge will reuse the data from [[PETRIC|https://github.com/SyneRBI/PETRIC/wiki
 ]]. In this edition, PET sinogram data will be generated from fewer counts, meaning that participants’ algorithms will need to handle increased noise levels in the input data.
 
@@ -53,10 +54,12 @@ The low-count datasets were created through sinogram bootstrapping, producing ne
 ]].
 
 **Training and Evaluation Data**
+
 At the start of the challenge, participants will receive a small set of phantom example data for use in method development and testing.
 The final competition datasets, used for evaluation and ranking, will be acquired after the challenge at multiple sites using both Siemens and GE clinical scanners. This approach helps to reduce bias towards a specific vendor or scanner model and ensures fair participation, since no team — including the organisers — will have access to the final ground truth data during the competition.
 
 **Data Contribution & Accessibility**
+
 Sites are invited to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. Further information for potential contributors is available on the [[Information-for-contributors-of-phantom-data-for-PETRIC]] page.
 
 All phantom datasets will be made publicly available after the challenge. Participants are encouraged to test their algorithms on additional datasets, such as those available through the [[Zenodo SyneRBI Community|https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest
