@@ -5,7 +5,7 @@
 > Technical support (CoSeC, UKRI STFC): Casper da Costa-Luis, Edoardo Pasca, Evgueni Ovtchinnikov
 
 ## Overview
-* Develop a PET reconstruction algorithm to solve a maximum a-posteriori estimate (MAP) using the smoothed relative difference prior (RDP) 
+* Develop a PET reconstruction algorithm to estimate a maximum a-posteriori solution (MAP) using the smoothed relative difference prior (RDP) 
 * Phantom data with low count levels from different scanners are available for development
 * An example repository on GitHub with an implementation of a reference algorithm will be provided
 * Make sure your algorithm is the fastest to reach our target image quality
@@ -14,7 +14,7 @@
 
 
 ## Overall description
-The Second PET Rapid Image Reconstruction Challenge (PETRIC2) is scheduled to run from 15 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
+The second PET Rapid Image Reconstruction Challenge (PETRIC2) is scheduled to run from 15 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
 
 **Overview**
 
@@ -22,13 +22,11 @@ Building on the success of the first PETRIC challenge and the clinical adoption 
 
 **Data & Task**
 
-Participants will be provided with a large collection of low-count phantom datasets acquired from various clinical PET scanners. The core task is to develop algorithms that can reconstruct images as close as possible to the converged reference image (for example, in terms of mean volume-of-interest standardized uptake value, or SUV), while doing so in the shortest possible computation time.
-
-An example solution that achieves convergence but requires significant computation time will be made available at the start of the challenge. This will serve as a baseline for comparison.
+Participants will be provided with a large collection of low-statistics phantom datasets acquired from various clinical PET scanners. The core task is to develop algorithms that can reconstruct images as close as possible to the converged reference image (for example, in terms of mean volume of interest standardised uptake value, or SUV), while doing so in the shortest possible computation time. An example solution that achieves convergence but requires significant computation time will be made available at the start of the challenge. This will serve as a baseline for comparison.
 
 **Tools & Resources**
 
-To lower the barrier to entry, the PET raw data will be pre-processed, allowing participation even from researchers with limited experience handling real-world PET data. Open-source toolkits—including SIRF [2], STIR [3], and CIL [4], will be provided to support algorithm development and testing. All implementations must use the specified SIRF projector, along with the provided multiplicative and additive projection data. This requirement ensures that image quality and reconstruction speed depend solely on the participants’ algorithms, rather than differences in projection modeling.
+To lower the barrier to entry, the PET raw data will be pre-processed, allowing participation even from researchers with limited experience in handling real-world PET data. Open-source toolkits—including SIRF [2], STIR [3], and CIL [4], will be provided to support algorithm development and testing. All implementations must use the specified SIRF projector, along with the provided multiplicative and additive projection data. This requirement ensures that image quality and reconstruction speed depend solely on the participants’ algorithms, rather than differences in projection modelling.
 
 **Open Science and Participation**
 
@@ -40,9 +38,9 @@ The three highest-ranked teams in the PETRIC2 Challenge will be announced during
 
 In addition, the top three teams that release their solutions as open source will each receive a monetary award distributed to the entire team:
 
-1. £500
-2. £300
-3. £150
+1. £700
+2. £350
+3. £200
 
 **Data**
 
@@ -60,10 +58,9 @@ The final competition datasets, used for evaluation and ranking, will be acquire
 
 **Data Contribution & Accessibility**
 
-Sites are invited to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. Further information for potential contributors is available on the [[Information-for-contributors-of-phantom-data-for-PETRIC]] page.
+Independent sites are encourage to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. Further information for potential contributors is available on the [[Information-for-contributors-of-phantom-data-for-PETRIC]] page.
 
-All phantom datasets will be made publicly available after the challenge. Participants are encouraged to test their algorithms on additional datasets, such as those available through the [[Zenodo SyneRBI Community|https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest
-]].
+All phantom datasets will be made publicly available after the challenge. Participants are encouraged to test their algorithms on additional datasets, such as those available through the [[Zenodo SyneRBI Community|https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest]].
 
 Due to challenges associated with data-sharing agreements, no patient data will be included in the current challenge.
 
@@ -72,10 +69,10 @@ Due to challenges associated with data-sharing agreements, no patient data will 
 - Finish: PETRIC2 closes on 15 February 2026 23:59 (GMT). Only submissions that fulfil the requirements listed below will be accepted.
 - Last date to make repository open access to qualify for monetary award: 28 February 2026 23:59 (GMT).
 - Announcement of final ranking: 9 March 2026.
-- Award Cermony: Details will follow soon.
+- Award Ceremony: Details will follow soon.
 
 ### Spirit of the competition
-The spirit of the competition is that the algorithm is a general-purpose algorithm, capable of reconstructing clinical PET data. The organizing committee has the right to disqualify any algorithms trying to violate that spirit.
+The spirit of the competition is that the algorithm is a general-purpose algorithm, capable of reconstructing clinical PET data. The organising committee has the right to disqualify any algorithms trying to violate that spirit.
 
 ### Steering Committee
 [Steering Panel of CCP SyneRBI](https://www.ccpsynerbi.ac.uk/wp-content/uploads/2023/09/CCPSyneRBI_SP_Membership_Sep2023.pdf)
@@ -83,7 +80,6 @@ The spirit of the competition is that the algorithm is a general-purpose algorit
 ## Detail on example script, submission procedure and metrics
 
 ### Examples
-
 We provide several examples in https://github.com/SyneRBI/PETRIC2/ called `main_*.py` (note that `main_OSEM.py` would clearly not converge
 to the required MAP solution). These examples can be used as a template for your own modifications and give some indication of how fast your own algorithm is. In addition, you could check the submissions to PETRIC1, more information is on the [PETRIC1](https://github.com/SyneRBI/PETRIC/wiki). A Docker container with all installed code will also be made available. 
 
