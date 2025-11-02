@@ -30,7 +30,7 @@ To lower the barrier to entry, the PET raw data will be pre-processed, allowing 
 
 **Open Science and Participation**
 
-In keeping with the principles of open science, participants who wish to be eligible for cash prizes must make their GitHub repositories publicly accessible under an open-source license that complies with the Open Source Initiative (OSI) definition after the conclusion of the challenge. To encourage broad participation, teams are also welcome to take part without releasing their code publicly, although such entries will not qualify for monetary awards (see below for further details). All teams are required to submit a summary abstract of up to 1,000 words describing their algorithm, its underlying methodology, and key design choices.
+In keeping with the principles of open science, participants who wish to be eligible for cash prizes must make their GitHub repositories publicly accessible under an open-source license that complies with the [Open Source Initiative (OSI)](https://opensource.org/osd/) definition after the conclusion of the challenge. To encourage broad participation, teams are also welcome to take part without releasing their code publicly, although such entries will not qualify for monetary awards (see below for further details). All teams are required to submit a summary abstract of up to 1,000 words describing their algorithm, its underlying methodology, and key design choices.
 
 **Awards**
 
