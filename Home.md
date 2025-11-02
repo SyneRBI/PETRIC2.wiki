@@ -44,12 +44,9 @@ In addition, the top three teams that release their solutions as open source wil
 
 **Data**
 
-For PETRIC2, the challenge will reuse the data from [[PETRIC|https://github.com/SyneRBI/PETRIC/wiki
-]]. In this edition, PET sinogram data will be generated from fewer counts, meaning that participants’ algorithms will need to handle increased noise levels in the input data.
+For PETRIC2, the challenge will reuse the data from the first [PETRIC](https://github.com/SyneRBI/PETRIC/wiki). In this edition, PET sinogram data will be generated from fewer counts, meaning that participants’ algorithms will need to handle increased noise levels in the input data.
 
-The low-count datasets were created through sinogram bootstrapping, producing new noise realisations from the existing PETRIC data. The noise scaling factors were selected to yield images of comparable noise levels when reconstructed using a simple OSEM (Ordered Subsets Expectation Maximisation) algorithm. Further details about the bootstrapping procedure can be found in [[noise_bootstrap.py|https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/noise_bootstrap.py
-]], and the scripts used for image quality assessment are available in [[data_QC.py|https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/data_QC.py
-]].
+The low-count datasets were created through sinogram bootstrapping, producing new noise realisations from the existing PETRIC data. The noise scaling factors were selected to yield images of comparable noise levels when reconstructed using a simple OSEM (Ordered Subsets Expectation Maximisation) algorithm. Further details about the bootstrapping procedure can be found in [noise_bootstrap.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/noise_bootstrap.py), and the scripts used for image quality assessment are available in [data_QC.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/data_QC.py).
 
 **Training and Evaluation Data**
 
@@ -58,9 +55,9 @@ The final competition datasets, used for evaluation and ranking, will be acquire
 
 **Data Contribution & Accessibility**
 
-Independent sites are encourage to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. Further information for potential contributors is available on the [[Information-for-contributors-of-phantom-data-for-PETRIC]] page.
+Independent sites are encourage to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. More information for potential contributors is available [here](https://github.com/SyneRBI/PETRIC/wiki/Information-for-contributors-of-phantom-data-for-PETRIC).
 
-All phantom datasets will be made publicly available after the challenge. Participants are encouraged to test their algorithms on additional datasets, such as those available through the [[Zenodo SyneRBI Community|https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest]].
+All phantom datasets will be made publicly available after the challenge. Participants are encouraged to test their algorithms on additional datasets, such as those available through the [Zenodo SyneRBI Community](https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest).
 
 Due to challenges associated with data-sharing agreements, no patient data will be included in the current challenge.
 
@@ -74,8 +71,7 @@ Due to challenges associated with data-sharing agreements, no patient data will 
 ### Spirit of the competition
 The spirit of the competition is that the algorithm is a general-purpose algorithm, capable of reconstructing clinical PET data. The organising committee has the right to disqualify any algorithms trying to violate that spirit.
 
-### Steering Committee
-[Steering Panel of CCP SyneRBI](https://www.ccpsynerbi.ac.uk/wp-content/uploads/2023/09/CCPSyneRBI_SP_Membership_Sep2023.pdf)
+### Steering Committee: [Steering Panel of CCP SyneRBI](https://www.ccpsynerbi.ac.uk/wp-content/uploads/2023/09/CCPSyneRBI_SP_Membership_Sep2023.pdf)
 
 ## Detail on example script, submission procedure and metrics
 
