@@ -26,7 +26,7 @@ Participants will be provided with a large collection of low-statistics phantom 
 
 **Tools & Resources**
 
-To lower the barrier to entry, the PET raw data will be pre-processed, allowing participation even from researchers with limited experience in handling real-world PET data. Open-source toolkits—including SIRF [2], STIR [3], and CIL [4], will be provided to support algorithm development and testing. All implementations must use the specified SIRF projector, along with the provided multiplicative and additive projection data. This requirement ensures that image quality and reconstruction speed depend solely on the participants’ algorithms, rather than differences in projection modelling.
+To lower the barrier to entry, the PET raw data will be pre-processed, allowing participation even from researchers with limited experience in handling real-world PET data. The open-source toolkits SIRF [2], STIR [3], and CIL [4] will be provided to support algorithm development and testing. All implementations must use the specified SIRF projector, along with the provided multiplicative and additive projection data. This requirement ensures that image quality and reconstruction speed depend solely on the participants’ algorithms, rather than differences in projection modelling.
 
 **Open Science and Participation**
 
@@ -51,7 +51,7 @@ The low-count datasets were created through sinogram bootstrapping, producing ne
 **Training and Evaluation Data**
 
 At the start of the challenge, participants will receive a small set of phantom example data for use in method development and testing.
-The final competition datasets, used for evaluation and ranking, will be acquired after the challenge at multiple sites using both Siemens and GE clinical scanners. This approach helps to reduce bias towards a specific vendor or scanner model and ensures fair participation, since no team — including the organisers — will have access to the final ground truth data during the competition.
+The final competition datasets, used for evaluation and ranking, will be acquired after the challenge at multiple sites using both Siemens and GE clinical scanners. This approach helps to reduce bias towards a specific vendor or scanner model and ensures fair participation, since no team - including the organisers - will have access to the final ground truth data during the competition.
 
 **Data Contribution & Accessibility**
 
