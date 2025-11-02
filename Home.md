@@ -16,7 +16,7 @@
 ## Overall description
 The second PET Rapid Image Reconstruction Challenge (PETRIC2) is scheduled to run from 15 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
 
-**Overview**
+**Background**
 
 Building on the success of the first PETRIC challenge and the clinical adoption of regularised image reconstruction methods in PET and other imaging modalities, PETRIC2 focuses on a smoothed version of the relative difference prior [1]. The event seeks to encourage innovation that balances reconstruction accuracy and computational efficiency.
 
