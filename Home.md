@@ -27,13 +27,16 @@ Participants will be provided with a large collection of low-count phantom datas
 An example solution that achieves convergence but requires significant computation time will be made available at the start of the challenge. This will serve as a baseline for comparison.
 
 **Tools & Resources**
+
 To lower the barrier to entry, the PET raw data will be pre-processed, allowing participation even from researchers with limited experience handling real-world PET data. Open-source toolkits—including SIRF [2], STIR [3], and CIL [4], will be provided to support algorithm development and testing. All implementations must use the specified SIRF projector, along with the provided multiplicative and additive projection data. This requirement ensures that image quality and reconstruction speed depend solely on the participants’ algorithms, rather than differences in projection modeling.
 
 **Open Science and Participation**
+
 In keeping with the principles of open science, participants who wish to be eligible for cash prizes must make their GitHub repositories publicly accessible under an open-source license that complies with the Open Source Initiative (OSI) definition after the conclusion of the challenge. To encourage broad participation, teams are also welcome to take part without releasing their code publicly, although such entries will not qualify for monetary awards (see below for further details). All teams are required to submit a summary abstract of up to 1,000 words describing their algorithm, its underlying methodology, and key design choices.
 
 **Awards**
-The three highest-ranked teams in the PETRIC2 Challenge will be announced during the [[Symposium on AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/)](), which will take place in London from 9–10 March 2026. All participants will be invited to submit an abstract in early December 2025 and will have the opportunity to present their work at the Symposium. Additional details about abstract submission guidelines and potential travel stipends will be provided closer to the date.
+
+The three highest-ranked teams in the PETRIC2 Challenge will be announced during the [Symposium on AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/)(), which will take place in London from 9–10 March 2026. All participants will be invited to submit an abstract in early December 2025 and will have the opportunity to present their work at the Symposium. Additional details about abstract submission guidelines and potential travel stipends will be provided closer to the date.
 
 In addition, the top three teams that release their solutions as open source will each receive a monetary award distributed to the entire team:
 
