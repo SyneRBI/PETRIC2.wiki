@@ -81,7 +81,7 @@ to the required MAP solution). These examples can be used as a template for your
 
 ### Submission via GitHub
 
-The code MUST run on Python 3.10 using SIRF. We will provide a private template repository for each team to work on.
+The code MUST run on Python 3.12 using SIRF. We will provide a private template repository for each team to work on.
 
 > [!NOTE]
 > Teams can submit up to 3 reconstruction algorithms to the challenge (on separate tags).
@@ -99,7 +99,7 @@ During the challenge, your pushed code will be automatically run and results wil
 
 ### Computational Resources
 
-We will run all reconstruction algorithms on the [STFC cloud computing services](https://www.scd.stfc.ac.uk/Pages/STFC-Cloud-Operations.aspx) platform. Each server will have an AMD EPYC 7452 32-Core CPU and NVIDIA A100-40GB GPU running under Ubuntu 22.04 with CUDA 11.8. Data (e.g. weights of a pre-trained network) can be downloaded before running the reconstruction algorithm but will be limited to 1 GB.
+We will run all reconstruction algorithms on the [STFC cloud computing services](https://www.scd.stfc.ac.uk/Pages/STFC-Cloud-Operations.aspx) platform. Each server will have an AMD EPYC 7452 32-Core CPU and NVIDIA A100-40GB GPU running under Ubuntu 22.04 with CUDA 12.8. Data (e.g. weights of a pre-trained network) can be downloaded before running the reconstruction algorithm but will be limited to 1 GB.
 
 ### Evaluation
 Evaluation and Ranking
