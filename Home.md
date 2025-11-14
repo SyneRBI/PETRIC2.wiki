@@ -2,7 +2,7 @@
 
 > Main organisers: Charalampos Tsoumpas (RU Groningen), Christoph Kolbitsch (PTB), Matthias Ehrhardt (U Bath), Kris Thielemans (UCL)
 >
-> Technical support (CoSeC, UKRI STFC): Casper da Costa-Luis, Edoardo Pasca, Evgueni Ovtchinnikov
+> Technical support (CoSeC, UKRI STFC): Casper da Costa-Luis, Edoardo Pasca
 
 ## Overview
 * Develop a PET reconstruction algorithm to estimate a maximum a-posteriori solution (MAP) using the smoothed relative difference prior (RDP) 
@@ -14,7 +14,7 @@
 
 
 ## Overall description
-The second PET Rapid Image Reconstruction Challenge (PETRIC2) is scheduled to run from 15 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
+The second PET Rapid Image reconstruction Challenge (PETRIC2) is scheduled to run from 15 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
 
 **Background**
 
@@ -30,7 +30,7 @@ To lower the barrier to entry, the PET raw data will be pre-processed, allowing 
 
 **Open Science and Participation**
 
-In keeping with the principles of open science, participants who wish to be eligible for cash prizes must make their GitHub repositories publicly accessible under an open-source license that complies with the [Open Source Initiative (OSI)](https://opensource.org/osd/) definition after the conclusion of the challenge. To encourage broad participation, teams are also welcome to take part without releasing their code publicly, although such entries will not qualify for monetary awards (see below for further details). All teams are required to submit a summary abstract of up to 1,000 words describing their algorithm, its underlying methodology, and key design choices.
+In keeping with the principles of open science, participants who wish to be eligible for cash prizes must make their GitHub repositories publicly accessible under an open-source license that complies with the [Open Source Initiative (OSI) definition](https://opensource.org/osd/) after the challenge. To encourage broad participation, teams are also welcome to take part without releasing their code publicly, although such entries will not qualify for monetary awards (see below for further details). All teams are required to submit a `README.md` summary abstract of up to 1,000 words describing their algorithm, its underlying methodology, and key design choices.
 
 **Awards**
 
@@ -48,7 +48,7 @@ For PETRIC2, the challenge will reuse the data from the first [PETRIC](https://g
 
 The low-count datasets were created through sinogram bootstrapping, producing new noise realisations from the existing PETRIC data. The noise scaling factors were selected to yield images of comparable noise levels when reconstructed using a simple OSEM (Ordered Subsets Expectation Maximisation) algorithm. Further details about the bootstrapping procedure can be found in [noise_bootstrap.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/noise_bootstrap.py), and the scripts used for image quality assessment are available in [data_QC.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/data_QC.py).
 
-The data can be found here <https://petric2.tomography.stfc.ac.uk/data/>.
+The data can be found here <https://petric.tomography.stfc.ac.uk/2/data/>.
 
 **Training and Evaluation Data**
 
@@ -57,7 +57,7 @@ The final competition datasets, used for evaluation and ranking, will be acquire
 
 **Data Contribution & Accessibility**
 
-Independent sites are encourage to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. More information for potential contributors is available [here](https://github.com/SyneRBI/PETRIC/wiki/Information-for-contributors-of-phantom-data-for-PETRIC).
+Independent sites are encourage to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. More information for potential contributors is available [here](https://github.com/SyneRBI/PETRIC2/wiki/Information-for-contributors-of-phantom-data-for-PETRIC2).
 
 All phantom datasets will be made publicly available after the challenge. Participants are encouraged to test their algorithms on additional datasets, such as those available through the [Zenodo SyneRBI Community](https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest).
 
@@ -79,7 +79,7 @@ The spirit of the competition is that the algorithm is a general-purpose algorit
 
 ### Examples
 We provide several examples in https://github.com/SyneRBI/PETRIC2/ called `main_*.py` (note that `main_OSEM.py` would clearly not converge
-to the required MAP solution). These examples can be used as a template for your own modifications and give some indication of how fast your own algorithm is. In addition, you could check the submissions to PETRIC1, more information is on the [PETRIC1](https://github.com/SyneRBI/PETRIC/wiki). A Docker container with all installed code will also be made available. 
+to the required MAP solution). These examples can be used as a template for your own modifications and give some indication of how fast your own algorithm is. In addition, you could check the submissions to PETRIC1, more information is on the [PETRIC1](https://github.com/SyneRBI/PETRIC/wiki). A Docker container with all installed code will also be made available.
 
 ### Submission via GitHub
 
@@ -97,14 +97,15 @@ Each tag in your repository must contain:
   + Author(s) & affiliation(s)
   + Brief description of your algorithm.
 
-During the challenge, your pushed code will be automatically run and results will be posted on the public leaderboard (link to be announced). This also allows you to troubleshoot your code. If you discover problems with our set-up, please [create an "Issue"](https://github.com/SyneRBI/PETRIC2/issues)
+During the challenge, your pushed code will be automatically run and results will be posted on the public [leaderboard]. This also allows you to troubleshoot your code. If you discover problems with our set-up, please [create an "Issue"](https://github.com/SyneRBI/PETRIC2/issues)
+
+[leaderboard]: https://petric.tomography.stfc.ac.uk/leaderboard/?smoothing=0#timeseries&_smoothingWeight=0
 
 ### Computational Resources
 
 We will run all reconstruction algorithms on the [STFC cloud computing services](https://www.scd.stfc.ac.uk/Pages/STFC-Cloud-Operations.aspx) platform. Each server will have an AMD EPYC 7452 32-Core CPU and NVIDIA A100-40GB GPU running under Ubuntu 22.04 with CUDA 12.8. Data (e.g. weights of a pre-trained network) can be downloaded before running the reconstruction algorithm but will be limited to 1 GB.
 
 ### Evaluation
-Evaluation and Ranking
 
 Among all submitted entries, the fastest algorithm to reach the target image quality will be identified. To ensure fairness and comparability, all algorithms will be executed until either:
 
@@ -187,8 +188,7 @@ where:
 - $MEAN(\cdot; R_i)$: mean for region $R_i$
 
 ## Reference algorithm
-The reference algorithm for PETRIC2 is a preconditioned limited-memory Broyden–Fletcher–Goldfarb–Shanno method with boundary constraints (LBFGSB-PC). This algorithm converges to the solution of the maximum a posteriori (MAP) reconstruction problem, providing a reliable benchmark for assessing performance. However, the LBFGSB-PC method typically requires a large number of iterations to reach convergence, which makes it slower compared to the more efficient implementations that participants are expected to develop. An example of PET image reconstruction using LBFGSB-PC in SIRF is available in the following [[notebook|https://github.com/SyneRBI/SIRF-Contribs/blob/master/src/notebooks/LBFGSBPC_illustration.ipynb
-]].
+The reference algorithm for PETRIC2 is a preconditioned limited-memory Broyden–Fletcher–Goldfarb–Shanno method with boundary constraints (LBFGSB-PC). This algorithm converges to the solution of the maximum a posteriori (MAP) reconstruction problem, providing a reliable benchmark for assessing performance. However, the LBFGSB-PC method typically requires a large number of iterations to reach convergence, which makes it slower compared to the more efficient implementations that participants are expected to develop. An example of PET image reconstruction using LBFGSB-PC in SIRF is available in the following [notebook](https://github.com/SyneRBI/SIRF-Contribs/blob/master/src/notebooks/LBFGSBPC_illustration.ipynb).
 
 ## Example submission
 To help you get started we have already created an example [submission](https://github.com/SyneRBI/PETRIC2/blob/main/main.py). Of course this will most likely not win the challenge but hopefully give you an idea of how to implement your own algorithm with the framework of PETRIC2.
