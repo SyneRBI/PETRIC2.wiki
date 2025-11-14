@@ -48,6 +48,8 @@ For PETRIC2, the challenge will reuse the data from the first [PETRIC](https://g
 
 The low-count datasets were created through sinogram bootstrapping, producing new noise realisations from the existing PETRIC data. The noise scaling factors were selected to yield images of comparable noise levels when reconstructed using a simple OSEM (Ordered Subsets Expectation Maximisation) algorithm. Further details about the bootstrapping procedure can be found in [noise_bootstrap.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/noise_bootstrap.py), and the scripts used for image quality assessment are available in [data_QC.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/data_QC.py).
 
+The data can be found here <https://petric2.tomography.stfc.ac.uk/data/>.
+
 **Training and Evaluation Data**
 
 At the start of the challenge, participants will receive a small set of phantom example data for use in method development and testing.
