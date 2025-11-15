@@ -12,6 +12,8 @@
 * Win cash prizes at the Symposium on [AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/)
 * Time frame: 15 November 2025 - 15 February 2026
 
+***Latest update***: **we have some difficulties with data preparation so the start of the challenge will be delayed with a few days. Apologies.
+Code is frozen though, so you can look at examples (and PETRIC1 submissions!) already.**
 
 ## Overall description
 The second PET Rapid Image reconstruction Challenge (PETRIC2) is scheduled to run from 15 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
@@ -46,18 +48,18 @@ In addition, the top three teams that release their solutions as open source wil
 
 For PETRIC2, the challenge will reuse the data from the first [PETRIC](https://github.com/SyneRBI/PETRIC/wiki). In this edition, PET sinogram data will be generated from fewer counts, meaning that participants’ algorithms will need to handle increased noise levels in the input data.
 
-The low-count datasets were created through sinogram bootstrapping, producing new noise realisations from the existing PETRIC data. The noise scaling factors were selected to yield images of comparable noise levels when reconstructed using a simple OSEM (Ordered Subsets Expectation Maximisation) algorithm. Further details about the bootstrapping procedure can be found in [noise_bootstrap.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/noise_bootstrap.py), and the scripts used for image quality assessment are available in [data_QC.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/data_QC.py).
+The (training) low-count datasets were created through sinogram bootstrapping, producing new noise realisations from the existing PETRIC data. The noise scaling factors were selected to yield images of comparable noise levels when reconstructed using a simple OSEM (Ordered Subsets Expectation Maximisation) algorithm. Further details about the bootstrapping procedure can be found in [noise_bootstrap.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/noise_bootstrap.py), and the scripts used for image quality assessment are available in [data_QC.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/data_QC.py).
 
 The data can be found here <https://petric.tomography.stfc.ac.uk/2/data/>.
 
 **Training and Evaluation Data**
 
 At the start of the challenge, participants will receive a small set of phantom example data for use in method development and testing.
-The final competition datasets, used for evaluation and ranking, will be acquired after the challenge at multiple sites using both Siemens and GE clinical scanners. This approach helps to reduce bias towards a specific vendor or scanner model and ensures fair participation, since no team - including the organisers - will have access to the final ground truth data during the competition.
+The final competition datasets, used for evaluation and ranking, will be acquired after the challenge at multiple sites using Siemens, GE, Positrigo and Mediso clinical scanners. This approach helps to reduce bias towards a specific vendor or scanner model and ensures fair participation, since no team - including the organisers - will have access to the final ground truth data during the competition.
 
 **Data Contribution & Accessibility**
 
-Independent sites are encourage to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. More information for potential contributors is available [here](https://github.com/SyneRBI/PETRIC2/wiki/Information-for-contributors-of-phantom-data-for-PETRIC2).
+Independent sites are encourage to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. More information for potential data contributors is available [here](https://github.com/SyneRBI/PETRIC2/wiki/Information-for-contributors-of-phantom-data-for-PETRIC2).
 
 All phantom datasets will be made publicly available after the challenge. Participants are encouraged to test their algorithms on additional datasets, such as those available through the [Zenodo SyneRBI Community](https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest).
 
