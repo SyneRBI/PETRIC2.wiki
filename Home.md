@@ -15,25 +15,25 @@
 ***Latest update***: **PETRIC2 is open!**
 
 ## Overall description
-The second PET Rapid Image reconstruction Challenge (PETRIC2) is scheduled to run from 17 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
+The second PET Rapid Image reconstruction Challenge (PETRIC2) aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
 
-**Background**
+### Background
 
-Building on the success of the first PETRIC challenge and the clinical adoption of regularised image reconstruction methods in PET and other imaging modalities, PETRIC2 focuses on a smoothed version of the relative difference prior [1]. The event seeks to encourage innovation that balances reconstruction accuracy and computational efficiency.
+Building on the success of the [first PETRIC](https://github.com/SyneRBI/PETRIC/wiki) challenge and the clinical adoption of regularised image reconstruction methods in PET and other imaging modalities, PETRIC2 focuses on a smoothed version of the relative difference prior [1]. The event seeks to encourage innovation that balances reconstruction accuracy and computational efficiency.
 
-**Data & Task**
+### Data & Task
 
 Participants will be provided with a large collection of low-statistics phantom datasets acquired from various clinical PET scanners. The core task is to develop algorithms that can reconstruct images as close as possible to the converged reference image (for example, in terms of mean volume of interest standardised uptake value, or SUV), while doing so in the shortest possible computation time. An example solution that achieves convergence but requires significant computation time will be made available at the start of the challenge. This will serve as a baseline for comparison.
 
-**Tools & Resources**
+### Tools & Resources
 
-To lower the barrier to entry, the PET raw data will be pre-processed, allowing participation even from researchers with limited experience in handling real-world PET data. The open-source toolkits SIRF [2], STIR [3], and CIL [4] will be provided to support algorithm development and testing. All implementations must use the specified SIRF projector, along with the provided multiplicative and additive projection data. This requirement ensures that image quality and reconstruction speed depend solely on the participants’ algorithms, rather than differences in projection modelling.
+To lower the barrier to entry, the PET raw data will be pre-processed, allowing participation even from researchers with limited experience in handling real-world PET data. The open-source toolkits SIRF 3.9 [2], STIR 6.3 [3], and CIL 25.0 [4] are provided to support algorithm development and testing. All implementations must use the specified SIRF projector, along with the provided multiplicative and additive projection data. This requirement ensures that image quality and reconstruction speed depend solely on the participants’ algorithms, rather than differences in projection modelling.
 
-**Open Science and Participation**
+### Open Science and Participation
 
 In keeping with the principles of open science, participants who wish to be eligible for cash prizes must make their GitHub repositories publicly accessible under an open-source license that complies with the [Open Source Initiative (OSI) definition](https://opensource.org/osd/) after the challenge. To encourage broad participation, teams are also welcome to take part without releasing their code publicly, although such entries will not qualify for monetary awards (see below for further details). All teams are required to submit a `README.md` summary abstract of up to 1,000 words describing their algorithm, its underlying methodology, and key design choices.
 
-**Awards**
+### Awards
 
 The three highest-ranked teams in the PETRIC2 Challenge will be announced during the [Symposium on AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/), which will take place in London from 9–10 March 2026. All participants will be invited to submit an abstract in early December 2025 and will have the opportunity to present their work at the Symposium. Additional details about abstract submission guidelines and potential travel stipends will be provided closer to the date.
 
@@ -43,20 +43,22 @@ In addition, the top three teams that release their solutions as open source wil
 2. £350
 3. £200
 
-**Data**
+### Data
 
-For PETRIC2, the challenge will reuse the data from the first [PETRIC](https://github.com/SyneRBI/PETRIC/wiki). In this edition, PET sinogram data will be generated from fewer counts, meaning that participants’ algorithms will need to handle increased noise levels in the input data.
+All data used in this challenge is from phantoms acquired on clinical PET scanners.
+
+#### Training Data
+For PETRIC2, the challenge will reuse the data from the [first PETRIC](https://github.com/SyneRBI/PETRIC/wiki). In this edition, PET sinogram data will be generated from fewer counts, meaning that participants’ algorithms will need to handle increased noise levels in the input data.
 
 The (training) low-count datasets were created through sinogram bootstrapping, producing new noise realisations from the existing PETRIC data. The noise scaling factors were selected to yield images of comparable noise levels when reconstructed using a simple OSEM (Ordered Subsets Expectation Maximisation) algorithm. Further details about the bootstrapping procedure can be found in [noise_bootstrap.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/noise_bootstrap.py), and the scripts used for image quality assessment are available in [data_QC.py](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/data_QC.py).
 
-The data can be found here <https://petric.tomography.stfc.ac.uk/2/data/>.
+<strong>The training data can be found here <https://petric.tomography.stfc.ac.uk/2/data/>.</strong>
 
-**Training and Evaluation Data**
+#### Evaluation Data
 
-At the start of the challenge, participants will receive a small set of phantom example data for use in method development and testing.
-The final competition datasets, used for evaluation and ranking, will be acquired after the challenge at multiple sites using Siemens, GE, Positrigo and Mediso clinical scanners. This approach helps to reduce bias towards a specific vendor or scanner model and ensures fair participation, since no team - including the organisers - will have access to the final ground truth data during the competition.
+The final competition datasets, used for evaluation and ranking, will be collated after the challenge at multiple sites using Siemens, GE, Positrigo and Mediso clinical scanners. This approach helps to reduce bias towards a specific vendor or scanner model and ensures fair participation, since no team - including the organisers - will have access to the final ground truth data during the competition.
 
-**Data Contribution & Accessibility**
+#### Data Contribution & Accessibility
 
 Independent sites are encourage to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. More information for potential data contributors is available [here](https://github.com/SyneRBI/PETRIC2/wiki/Information-for-contributors-of-phantom-data-for-PETRIC2).
 
@@ -74,7 +76,8 @@ Due to challenges associated with data-sharing agreements, no patient data will 
 ### Spirit of the competition
 The spirit of the competition is that the algorithm is a general-purpose algorithm, capable of reconstructing clinical PET data. The organising committee has the right to disqualify any algorithms trying to violate that spirit.
 
-### Steering Committee: [Steering Panel of CCP SyneRBI](https://www.ccpsynerbi.ac.uk/wp-content/uploads/2023/09/CCPSyneRBI_SP_Membership_Sep2023.pdf)
+### Steering Committee:
+[Steering Panel of CCP SyneRBI](https://www.ccpsynerbi.ac.uk/wp-content/uploads/2023/09/CCPSyneRBI_SP_Membership_Sep2023.pdf)
 
 ## Detail on example script, submission procedure and metrics
 
@@ -84,7 +87,7 @@ to the required MAP solution). These examples can be used as a template for your
 
 ### Submission via GitHub
 
-The code MUST run on Python 3.12 using SIRF. We will provide a private template repository for each team to work on.
+The code MUST run on Python 3.12 using SIRF 3.9. We will provide a private template repository for each team to work on.
 
 > [!NOTE]
 > Teams can submit up to 3 reconstruction algorithms to the challenge (on separate tags).
@@ -100,7 +103,7 @@ Each tag in your repository must contain:
 
 During the challenge, your pushed code will be automatically run and results will be posted on the public [leaderboard]. This also allows you to troubleshoot your code. If you discover problems with our set-up, please [create an "Issue"](https://github.com/SyneRBI/PETRIC2/issues)
 
-[leaderboard]: https://petric.tomography.stfc.ac.uk/leaderboard/?smoothing=0#timeseries&_smoothingWeight=0
+[leaderboard]: https://petric.tomography.stfc.ac.uk/2/leaderboard/?smoothing=0#timeseries&_smoothingWeight=0
 
 ### Computational Resources
 
