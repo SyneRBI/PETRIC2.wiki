@@ -10,13 +10,13 @@
 * An example repository on GitHub with an implementation of a reference algorithm will be provided
 * Make sure your algorithm is the fastest to reach our target image quality
 * Win cash prizes at the Symposium on [AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/)
-* Time frame: 15 November 2025 - 15 February 2026
+* Time frame: 17 November 2025 - 15 February 2026
 
 ***Latest update***: **we have some difficulties with data preparation so the start of the challenge will be delayed with a few days. Apologies.
 Code is frozen though, so you can look at examples (and PETRIC1 submissions!) already.**
 
 ## Overall description
-The second PET Rapid Image reconstruction Challenge (PETRIC2) is scheduled to run from 15 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
+The second PET Rapid Image reconstruction Challenge (PETRIC2) is scheduled to run from 17 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
 
 **Background**
 
@@ -66,7 +66,7 @@ All phantom datasets will be made publicly available after the challenge. Partic
 Due to challenges associated with data-sharing agreements, no patient data will be included in the current challenge.
 
 ### Timeline
-- Start: PETRIC2 starts on 15 November 2025. Example code and datasets will be available from this point at https://github.com/SyneRBI/PETRIC2.
+- Start: PETRIC2 starts on 17 November 2025. Example code and datasets will be available from this point at https://github.com/SyneRBI/PETRIC2.
 - Finish: PETRIC2 closes on 15 February 2026 23:59 (GMT). Only submissions that fulfil the requirements listed below will be accepted.
 - Last date to make repository open access to qualify for monetary award: 28 February 2026 23:59 (GMT).
 - Announcement of final ranking: 9 March 2026.
@@ -190,7 +190,8 @@ where:
 - $MEAN(\cdot; R_i)$: mean for region $R_i$
 
 ## Reference algorithm
-The reference algorithm for PETRIC2 is a preconditioned limited-memory Broyden–Fletcher–Goldfarb–Shanno method with boundary constraints (LBFGSB-PC). This algorithm converges to the solution of the maximum a posteriori (MAP) reconstruction problem, providing a reliable benchmark for assessing performance. However, the LBFGSB-PC method typically requires a large number of iterations to reach convergence, which makes it slower compared to the more efficient implementations that participants are expected to develop. An example of PET image reconstruction using LBFGSB-PC in SIRF is available in the following [notebook](https://github.com/SyneRBI/SIRF-Contribs/blob/master/src/notebooks/LBFGSBPC_illustration.ipynb).
+The reference algorithm for PETRIC2 is a preconditioned limited-memory Broyden–Fletcher–Goldfarb–Shanno method with boundary constraints (LBFGSB-PC),
+inspired by [8]. This algorithm converges to the solution of the maximum a posteriori (MAP) reconstruction problem, providing a reliable benchmark for assessing performance. However, the LBFGSB-PC method typically requires a relatively large number of iterations to reach convergence, and does not use subsets, which makes it slower compared to the more efficient implementations that participants are expected to develop. An example of PET image reconstruction using LBFGSB-PC in SIRF is available in the following [notebook](https://github.com/SyneRBI/SIRF-Contribs/blob/master/src/notebooks/LBFGSBPC_illustration.ipynb). The actual implementation for the preconditioner we used for PETRIC2 is [here](https://github.com/SyneRBI/PETRIC2/blob/main/SIRF_data_preparation/run_LBFGSBPC.py).
 
 ## Example submission
 To help you get started we have already created an example [submission](https://github.com/SyneRBI/PETRIC2/blob/main/main.py). Of course this will most likely not win the challenge but hopefully give you an idea of how to implement your own algorithm with the framework of PETRIC2.
@@ -227,3 +228,5 @@ https://github.com/TomographicImaging/CIL
 [6] Schramm, G., Thielemans, K., 2024. PARALLELPROJ—an open-source framework for fast calculation of projections in tomography. Front. Nucl. Med. 3. https://doi.org/10.3389/fnume.2023.1324562
 
 [7] Tsai, Y.-J., Schramm, G., Ahn, S., Bousse, A., Arridge, S., Nuyts, J., Hutton, B.F., Stearns, C.W., Thielemans, K., 2020. Benefits of Using a Spatially-Variant Penalty Strength With Anatomical Priors in PET Reconstruction. IEEE Transactions on Medical Imaging 39, 11–22. https://doi.org/10.1109/TMI.2019.2913889
+
+[8][1] Y.-J. Tsai et al., ‘Fast Quasi-Newton Algorithms for Penalized Reconstruction in Emission Tomography and Further Improvements via Preconditioning’, IEEE Transactions on Medical Imaging, p. 1, 2017, doi: [10.1109/tmi.2017.2786865](https://doi.org/10.1109/tmi.2017.2786865).
