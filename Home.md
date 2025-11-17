@@ -1,6 +1,6 @@
 # PETRIC 2: Second PET Rapid Image reconstruction Challenge
 
-> Main organisers: Charalampos Tsoumpas (RU Groningen), Christoph Kolbitsch (PTB), Matthias Ehrhardt (U Bath), Kris Thielemans (UCL)
+> Main organisers: Matthias Ehrhardt (U Bath), Christoph Kolbitsch (PTB), Charalampos Tsoumpas (RU Groningen), Kris Thielemans (UCL).
 >
 > Technical support (CoSeC, UKRI STFC): Casper da Costa-Luis, Edoardo Pasca
 
