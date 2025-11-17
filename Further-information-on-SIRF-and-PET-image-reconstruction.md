@@ -9,7 +9,7 @@ Platform for Synergistic Reconstruction for Biomedical Imaging (formerly CCP PET
 
 ## PET image reconstruction using SIRF
 
-We provide a range of different teaching materials. In addition to recorded lectures we also have a selection of notebooks which explain you different aspects of SIRF. A good starting point for this challenge are the [PET exercises](https://github.com/SyneRBI/SIRF-Exercises/tree/master/notebooks/PET). 
+We provide a range of different teaching materials on the [SyneRBI web-page, tab Training](https://www.ccpsynerbi.ac.uk/training-matrix/). In addition to recorded lectures we also have a selection of notebooks which explain you different aspects of SIRF. A good starting point for this challenge are the [PET exercises](https://github.com/SyneRBI/SIRF-Exercises/tree/master/notebooks/PET). 
 PET related material is also available at [SIRF-Contribs](https://github.com/SyneRBI/SIRF-Contribs/), including example implementations of (modified) BSREM, the de Pierro algorithm. In addition, the [CIL-Demos](https://github.com/TomographicImaging/CIL-Demos) repository contains some examples of iterative reconstruction that could be useful for participants as well.
 
 Of course we hope that this challenge will spark your interest in SIRF and that you also have a look at all the other things you can do with SIRF besides PET image reconstruction!
