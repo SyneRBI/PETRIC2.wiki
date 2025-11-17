@@ -12,8 +12,7 @@
 * Win cash prizes at the Symposium on [AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/)
 * Time frame: 17 November 2025 - 15 February 2026
 
-***Latest update***: **we have some difficulties with data preparation so the start of the challenge will be delayed with a few days. Apologies.
-Code is frozen though, so you can look at examples (and PETRIC1 submissions!) already.**
+***Latest update***: **PETRIC2 is open!**
 
 ## Overall description
 The second PET Rapid Image reconstruction Challenge (PETRIC2) is scheduled to run from 17 November 2025 to 15 February 2026. The challenge aims to advance research in the development of fast positron emission tomography (PET) image reconstruction algorithms that are suitable for real-world clinical data.
