@@ -35,7 +35,7 @@ In keeping with the principles of open science, participants who wish to be elig
 
 ### Awards
 
-The three highest-ranked teams in the PETRIC2 Challenge will be announced during the [Symposium on AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/), which will take place in London from 9–10 March 2026. All participants will be invited to submit an abstract in early December 2025 and will have the opportunity to present their work at the Symposium. Additional details about abstract submission guidelines and potential travel stipends will be provided closer to the date.
+The three highest-ranked teams in the PETRIC2 Challenge will be invited to present their submission at the [Symposium on AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/), which will take place in London from 9–10 March 2026, where we will announce the final ranking. Travel costs for speaker of each team will be reimbursed.
 
 In addition, the top three teams that release their solutions as open source will each receive a monetary award distributed to the entire team:
 
