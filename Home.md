@@ -1,5 +1,10 @@
 # PETRIC 2: Second PET Rapid Image reconstruction Challenge
 
+[![website](https://img.shields.io/badge/announcement-website-purple?logo=workplace&logoColor=white)](https://www.ccpsynerbi.ac.uk/events/petric2/)
+[![register](https://img.shields.io/badge/participate-register-green?logo=ticktick&logoColor=white)](https://github.com/SyneRBI/PETRIC2/issues/new/choose)
+[![leaderboard](https://img.shields.io/badge/rankings-leaderboard-orange?logo=tensorflow&logoColor=white)][leaderboard]
+[![discord](https://img.shields.io/badge/chat-discord-blue?logo=discord&logoColor=white)](https://discord.gg/Ayd72Aa4ry)
+
 > Main organisers: Matthias Ehrhardt (U Bath), Christoph Kolbitsch (PTB), Charalampos Tsoumpas (RU Groningen), Kris Thielemans (UCL).
 >
 > Technical support (CoSeC, UKRI STFC): Casper da Costa-Luis, Edoardo Pasca
