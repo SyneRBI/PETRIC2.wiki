@@ -24,7 +24,7 @@ The second PET Rapid Image reconstruction Challenge (PETRIC2) aims to advance re
 
 ### Background
 
-Building on the success of the [first PETRIC](https://github.com/SyneRBI/PETRIC/wiki) challenge and the clinical adoption of regularised image reconstruction methods in PET and other imaging modalities, PETRIC2 focuses on a smoothed version of the relative difference prior [1]. The event seeks to encourage innovation that balances reconstruction accuracy and computational efficiency.
+Building on the success of the [first PETRIC](https://github.com/SyneRBI/PETRIC/wiki) challenge [0] and the clinical adoption of regularised image reconstruction methods in PET and other imaging modalities, PETRIC2 focuses on a smoothed version of the relative difference prior [1]. The event seeks to encourage innovation that balances reconstruction accuracy and computational efficiency.
 
 ### Data & Task
 
@@ -218,6 +218,8 @@ Check our [page with more information on the software available](Further-informa
 - The evaluation will be performed as described above.
 
 ## References
+
+[0] da Costa-Luis, C., Ehrhardt, M. J., Kolbitsch, C., Ovtchinnikov, E., Pasca, E., Thielemans, K., & Tsoumpas, C. (2025) PET Rapid Image Reconstruction Challenge (PETRIC). [arXiv#2511.22566](http://arxiv.org/abs/2511.22566).
 
 [1] Nuyts, J., Bequé, D., Dupont, P., & Mortelmans, L. (2002). A Concave Prior Penalizing Relative Differences for Maximum-a-Posteriori Reconstruction in Emission Tomography. IEEE Transactions on Nuclear Science, 49(1), 56–60.
 
