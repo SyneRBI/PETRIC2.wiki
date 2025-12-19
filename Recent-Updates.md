@@ -24,3 +24,5 @@ Finally, there have been 2 reports of segmentation faults for people running PET
 - out of memory, see https://discord.com/channels/1242028164105109574/1252651306779152535/1451578169307037766 and subsequent messages for a work-around.
 
 If you have difficulties, we highly recommend you to submit a test version via GitHub, and of course communicate on Discord.
+
+Our sincere apologies.
