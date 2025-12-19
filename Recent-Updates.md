@@ -18,3 +18,9 @@ Implementation is [here](https://github.com/SyneRBI/PETRIC2/blob/37d5e8a6ccbcc91
 Please note that for your reconstruction software, nothing has to be changed.
 
 We have now uploaded 3 more datasets (using the new $\kappa$), see [the data server](https://petric.tomography.stfc.ac.uk/2/data/files/). We will endeavour to upload more soon.
+
+Finally, there have been 2 reports of segmentation faults for people running PETRIC2 on their own systems, caused by
+- too many threads, see https://github.com/SyneRBI/PETRIC2/issues/38 for a work-around.
+- out of memory, see https://discord.com/channels/1242028164105109574/1252651306779152535/1451578169307037766 and subsequent messages for a work-around.
+
+If you have difficulties, we highly recommend you to submit a test version via GitHub, and of course communicate on Discord.
