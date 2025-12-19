@@ -165,9 +165,9 @@ with
 - $w_{ij}$ weight factors (here taken as “horizontal” voxel-size divided
   by Euclidean distance between the $i$ and $j$ voxels),
 
-- $\mathbf{\kappa}$ an image to give voxel-dependent weights ([here
-  predetermined as the sqrt of minus the row-sum of the Hessian of the log-likelihood at
-  an initial OSEM reconstruction](https://github.com/SyneRBI/PETRIC2/blob/f62fb6f5d919821d2a0d21966533c213f1d3586c/SIRF_data_preparation/create_initial_images.py#L78), see eq. 25 in \[7\])
+- $\mathbf{\kappa}$ an image to give voxel-dependent weights (here
+  predetermined as an approximation of the sqrt of minus the row-sum of the Hessian of the log-likelihood at
+  an initial OSEM reconstruction, see eq. 25 in \[7\], but less sensitive to noise, see [here](https://github.com/SyneRBI/PETRIC2/blob/37d5e8a6ccbcc910222a08961c75cc9a3abfd712/SIRF_data_preparation/create_initial_images.py#L81)),
 
 - $\gamma$ an edge-preservation parameter (here taken as 2),
 
