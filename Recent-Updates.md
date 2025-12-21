@@ -12,7 +12,7 @@ $$
 \kappa^2 = P^T . ((1 / (P.x + b + 0.0001)) * P.1 )
 $$
 
-with $P = D(m) A$ and $b = D(m) a$, see [[the forward model | Home#optimisation-problem-details]] and $x$ an image obtained by filtering the provided OSEM image with a 3D Gaussian of 8mm FWHM.
+with $P = D(m) A$ and $b = D(m) a$, see [[the forward model | Home#optimisation-problem-details]], and $x$ an image obtained by filtering the provided OSEM image with a 3D isotropic Gaussian of 8mm FWHM.
 Implementation is [here](https://github.com/SyneRBI/PETRIC2/blob/37d5e8a6ccbcc910222a08961c75cc9a3abfd712/SIRF_data_preparation/create_initial_images.py#L81). You can find some more information in [PR #36](https://github.com/SyneRBI/PETRIC2/pull/36). Except for the initial 2 data-sets [NeuroLF_Hoffman_Dataset](https://petric.tomography.stfc.ac.uk/2/data/files/NeuroLF_Hoffman_Dataset/) and [Siemens_mMR_NEMA_IQ](https://petric.tomography.stfc.ac.uk/2/data/files/Siemens_mMR_NEMA_IQ/), all others are/will be generated with the new $\kappa$.
 
 Please note that for your reconstruction software, nothing has to be changed.
