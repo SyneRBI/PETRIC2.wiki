@@ -1,8 +1,8 @@
 Here you find the recent updates of our challenge:
 
-## 17 November
+## 21 December
 
-PETRIC2 is open! We currently have only limited training data available at https://petric.tomography.stfc.ac.uk/2/data, but more will follow in the next few days.
+We've limited STIR's OpenMP threads (to 8) in order to reduce RAM usage (particularly for the Vision600 datasets) [#40](https://github.com/SyneRBI/PETRIC2/pull/40).
 
 ## 19 December
 
@@ -13,7 +13,7 @@ $$
 $$
 
 with $P = D(m) A$ and $b = D(m) a$, see [[the forward model | Home#optimisation-problem-details]], and $x$ an image obtained by filtering the provided OSEM image with a 3D isotropic Gaussian of 8mm FWHM.
-Implementation is [here](https://github.com/SyneRBI/PETRIC2/blob/37d5e8a6ccbcc910222a08961c75cc9a3abfd712/SIRF_data_preparation/create_initial_images.py#L81). You can find some more information in [PR #36](https://github.com/SyneRBI/PETRIC2/pull/36). Except for the initial 2 data-sets [NeuroLF_Hoffman_Dataset](https://petric.tomography.stfc.ac.uk/2/data/files/NeuroLF_Hoffman_Dataset/) and [Siemens_mMR_NEMA_IQ](https://petric.tomography.stfc.ac.uk/2/data/files/Siemens_mMR_NEMA_IQ/), all others are/will be generated with the new $\kappa$.
+Implementation is [here](https://github.com/SyneRBI/PETRIC2/blob/37d5e8a6ccbcc910222a08961c75cc9a3abfd712/SIRF_data_preparation/create_initial_images.py#L81). You can find some more information in [#36](https://github.com/SyneRBI/PETRIC2/pull/36). Except for the initial 2 data-sets [NeuroLF_Hoffman_Dataset](https://petric.tomography.stfc.ac.uk/2/data/files/NeuroLF_Hoffman_Dataset/) and [Siemens_mMR_NEMA_IQ](https://petric.tomography.stfc.ac.uk/2/data/files/Siemens_mMR_NEMA_IQ/), all others are/will be generated with the new $\kappa$.
 
 Please note that for your reconstruction software, nothing has to be changed.
 
@@ -26,3 +26,7 @@ Finally, there have been 2 reports of segmentation faults for people running PET
 If you have difficulties, we highly recommend you to submit a test version via GitHub, and of course communicate on Discord.
 
 Our sincere apologies.
+
+## 17 November
+
+PETRIC2 is open! We currently have only limited training data available at https://petric.tomography.stfc.ac.uk/2/data, but more will follow in the next few days.
