@@ -1,5 +1,11 @@
 Here you find the recent updates of our challenge:
 
+## 17 January 2026
+
+We've added 3 more example data sets. GE_DMI4_NEMA_IQ, GE_D690_NEMA_IQ, Siemens_Vision600_Hoffman.
+You can download them from https://petric.tomography.stfc.ac.uk/2/data/ as usual.
+You can check the corresponding scripts in `SIRF_data_preparation` on how these data were constructed by bootstrapping from the PETRIC1 data.
+
 ## 21 December
 
 We've limited STIR's OpenMP threads (to 8) in order to reduce RAM usage (particularly for the Vision600 datasets) [#40](https://github.com/SyneRBI/PETRIC2/pull/40).
