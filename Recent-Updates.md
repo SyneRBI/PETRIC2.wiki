@@ -1,5 +1,10 @@
 Here you find the recent updates of our challenge:
 
+## 25 January 2026
+
+- We've now fixed the GE_DMI4_NEMA_IQ `penalisation_factor.txt` and `reference_image.*`. All other input files remain the same. In the version that was originally uploaded, the penalisation factor was too high and did not correspond to the supplied reference image. 
+- We've uploaded Mediso_NEMA_IQ data, bootstrapped from the PETRIC1 data.
+
 ## 17 January 2026
 
 We've added 3 more example data sets. GE_DMI4_NEMA_IQ, GE_D690_NEMA_IQ, Siemens_Vision600_Hoffman.
