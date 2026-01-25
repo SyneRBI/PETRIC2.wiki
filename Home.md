@@ -206,6 +206,7 @@ Check our [page with more information on the software available](Further-informa
 
 ## Support
 - Please regularly check [[this page with current status and updates | Recent-Updates]].
+- [[ Frequently Asked Questions | FAQ]] and [[ more information on SIRF and CIL | Further-information-on-SIRF-and-PET-image-reconstruction]].
 - If you have SIRF or PETRIC2 questions, you could join our Discord server ([invitation link](https://discord.gg/kCBjPrHZzH)).
 - For problems with our set-up, please create an "Issue" on https://github.com/SyneRBI/PETRIC2/issues.
 
@@ -238,4 +239,4 @@ https://github.com/TomographicImaging/CIL
 
 [7] Tsai, Y.-J., Schramm, G., Ahn, S., Bousse, A., Arridge, S., Nuyts, J., Hutton, B.F., Stearns, C.W., Thielemans, K., 2020. Benefits of Using a Spatially-Variant Penalty Strength With Anatomical Priors in PET Reconstruction. IEEE Transactions on Medical Imaging 39, 11–22. https://doi.org/10.1109/TMI.2019.2913889
 
-[8][1] Y.-J. Tsai et al., ‘Fast Quasi-Newton Algorithms for Penalized Reconstruction in Emission Tomography and Further Improvements via Preconditioning’, IEEE Transactions on Medical Imaging, p. 1, 2017, doi: [10.1109/tmi.2017.2786865](https://doi.org/10.1109/tmi.2017.2786865).
+[8] Y.-J. Tsai et al., ‘Fast Quasi-Newton Algorithms for Penalized Reconstruction in Emission Tomography and Further Improvements via Preconditioning’, IEEE Transactions on Medical Imaging, p. 1, 2017, doi: [10.1109/tmi.2017.2786865](https://doi.org/10.1109/tmi.2017.2786865).
