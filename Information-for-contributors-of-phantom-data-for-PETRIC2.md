@@ -92,8 +92,9 @@ Please contact Harry Tsoumpas <c.tsoumpas@umcg.nl> and Kris Thielemans
 <k.thielemans@ucl.ac.uk> by email for instructions.
 
 After some checks by our team, please upload this data to Zenodo or
-similar (not urgent, but it will allow us to reference you). See the
-[SyneRBI community on
+similar (not urgent, but it will allow us to reference you). See
+- the [Zenodo upload instructions](https://help.zenodo.org/docs/deposit/create-new-upload/). You could first use Zenodo's sandbox, such that we can check before you make it public, as a Zenodo record cannot be modified (but it can be updated).
+- the [SyneRBI community on
 Zenodo](https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset)
 for existing data (older data-sets do not follow the description in this
 document).
