@@ -92,12 +92,17 @@ Please contact Harry Tsoumpas <c.tsoumpas@umcg.nl> and Kris Thielemans
 <k.thielemans@ucl.ac.uk> by email for instructions.
 
 After some checks by our team, please upload this data to Zenodo or
-similar (not urgent, but it will allow us to reference you). See
-- the [Zenodo upload instructions](https://help.zenodo.org/docs/deposit/create-new-upload/). You could first use Zenodo's sandbox, such that we can check before you make it public, as a Zenodo record cannot be modified (but it can be updated).
-- the [SyneRBI community on
-Zenodo](https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset)
-for existing data (older data-sets do not follow the description in this
-document).
+similar (not urgent, but it will allow us to reference you). 
+
+We would like the data on Zenodo so that we can reference you using a Digital Object Identifier (DOI) provided by Zenodo. Note that DOIs are intended to be permanent identifiers, so files uploaded cannot be changed once published. Zenodo provide a sandpit site where users can test file uploads and downloads without creating a permanent DOI. If you are not familiar with Zenodo uploading, it is useful to try the sandpit site before creating a permanent public record.
+
+- [Zenodo sandpit server](https://sandbox.zenodo.org). If you wish to login to the Zenodo sandpit using credentials of an Orcid account, I recommend first logging in to the main [Zenodo](https://zenodo.org) site and then going to the Zenodo sandpit site, otherwise the system can get confused and try to validate you using an Orcid sandpit.
+
+For more information, see the [Zenodo upload instructions](https://help.zenodo.org/docs/deposit/create-new-upload/).
+
+We manage a Zenodo community called [Synerbi](https://zenodo.org/communities/synerbi/records?q=&l=list&p=1&s=10&sort=newest) that provides links to all data associated with this community. We encourage data for this challenge to be part of this community. Users with data on Zenodo can request that existing data be linked to this community. Alternatively, you can [upload directly to this community](https://zenodo.org/uploads/new?community=synerbi).
+
+
 
 We will also upload the “prepared” data to Zenodo, referring to your
 DOI.
