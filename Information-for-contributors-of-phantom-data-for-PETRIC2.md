@@ -102,7 +102,7 @@ We manage a Zenodo community called [Synerbi](https://zenodo.org/communities/syn
 
 
 
-We will also upload the “prepared” data to Zenodo, referring to your DOI.
+We will also upload the “prepared” data for the challenge to Zenodo, referring to your DOI.
 
 ## Appendix 1: README.md skeleton for description of phantom data
 
