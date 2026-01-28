@@ -89,23 +89,20 @@ Data will need to be open access. We highly recommend to use the
 ## Uploading
 
 Please contact Harry Tsoumpas <c.tsoumpas@umcg.nl> and Kris Thielemans
-<k.thielemans@ucl.ac.uk> by email for instructions.
+<k.thielemans@ucl.ac.uk> by email for instructions. After some checks by our team, please upload this data to a permanent store.
+In the following, we assume upload to Zenodo, but similar repositories are also acceptable. 
 
-After some checks by our team, please upload this data to Zenodo or
-similar (not urgent, but it will allow us to reference you). 
+We would like the data on a permanent store so that we can use a Digital Object Identifier (DOI) to cite your data. Note that DOIs are intended to be permanent identifiers, so files uploaded to Zenodo cannot be changed once published. Zenodo provide a sandpit site where users can test file uploads and downloads without creating a permanent DOI. If you are not familiar with Zenodo uploading, it is useful to try the sandpit site before creating a permanent public record.
 
-We would like the data on Zenodo so that we can reference you using a Digital Object Identifier (DOI) provided by Zenodo. Note that DOIs are intended to be permanent identifiers, so files uploaded cannot be changed once published. Zenodo provide a sandpit site where users can test file uploads and downloads without creating a permanent DOI. If you are not familiar with Zenodo uploading, it is useful to try the sandpit site before creating a permanent public record.
-
-- [Zenodo sandpit server](https://sandbox.zenodo.org). If you wish to login to the Zenodo sandpit using credentials of an Orcid account, I recommend first logging in to the main [Zenodo](https://zenodo.org) site and then going to the Zenodo sandpit site, otherwise the system can get confused and try to validate you using an Orcid sandpit.
+- [Zenodo sandpit server](https://sandbox.zenodo.org). If you wish to login to the Zenodo sandpit site using Orcid credentials, I recommend first logging in to the main [Zenodo](https://zenodo.org) site and then going to the Zenodo sandpit site, otherwise the system can get confused and try to validate you using an Orcid sandpit.
 
 For more information, see the [Zenodo upload instructions](https://help.zenodo.org/docs/deposit/create-new-upload/).
 
-We manage a Zenodo community called [Synerbi](https://zenodo.org/communities/synerbi/records?q=&l=list&p=1&s=10&sort=newest) that provides links to all data associated with this community. We encourage data for this challenge to be part of this community. Users with data on Zenodo can request that existing data be linked to this community. Alternatively, you can [upload directly to this community](https://zenodo.org/uploads/new?community=synerbi).
+We manage a Zenodo community called [Synerbi](https://zenodo.org/communities/synerbi/records?q=&l=list&p=1&s=10&sort=newest) that provides links to data associated with this community. We encourage data for this challenge to be part of this community. Users with data on Zenodo can request that existing data be linked to this community. Alternatively, you can [upload directly to this community](https://zenodo.org/uploads/new?community=synerbi).
 
 
 
-We will also upload the “prepared” data to Zenodo, referring to your
-DOI.
+We will also upload the “prepared” data to Zenodo, referring to your DOI.
 
 ## Appendix 1: README.md skeleton for description of phantom data
 
