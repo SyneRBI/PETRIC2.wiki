@@ -1,3 +1,5 @@
+
+
 # PETRIC 2: Second PET Rapid Image reconstruction Challenge
 
 [![website](https://img.shields.io/badge/announcement-website-purple?logo=workplace&logoColor=white)](https://www.ccpsynerbi.ac.uk/events/petric2/)
@@ -65,7 +67,7 @@ The final competition datasets, used for evaluation and ranking, will be collate
 
 #### Data Contribution & Accessibility
 
-Independent sites are encourage to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. More information for potential data contributors is available [here](https://github.com/SyneRBI/PETRIC2/wiki/Information-for-contributors-of-phantom-data-for-PETRIC2).
+Independent sites are encouraged to contribute acquired raw phantom data (together with defined Regions of Interest) to help expand the final testing dataset. More information for potential data contributors is available [here](https://github.com/SyneRBI/PETRIC2/wiki/Information-for-contributors-of-phantom-data-for-PETRIC2).
 
 All phantom datasets will be made publicly available after the challenge. Participants are encouraged to test their algorithms on additional datasets, such as those available through the [Zenodo SyneRBI Community](https://zenodo.org/communities/synerbi/records?q=&f=resource_type%3Adataset&l=list&p=1&s=10&sort=newest).
 
@@ -84,11 +86,15 @@ The spirit of the competition is that the algorithm is a general-purpose algorit
 ### Steering Committee:
 [Steering Panel of CCP SyneRBI](https://www.ccpsynerbi.ac.uk/wp-content/uploads/2023/09/CCPSyneRBI_SP_Membership_Sep2023.pdf)
 
-## Detail on example script, submission procedure and metrics
+## Detail on docker image, example scripts, submission procedure and metrics
+
+### Docker image
+
+You can use our docker image with all code pre-installed. See [PETRIC2/readme#organiser-setup](https://github.com/SyneRBI/PETRIC2/?tab=readme-ov-file#organiser-setup).
 
 ### Examples
 We provide several examples in https://github.com/SyneRBI/PETRIC2/ called `main_*.py` (note that `main_OSEM.py` would clearly not converge
-to the required MAP solution). These examples can be used as a template for your own modifications and give some indication of how fast your own algorithm is. In addition, you could check the submissions to PETRIC1, more information is on the [PETRIC1](https://github.com/SyneRBI/PETRIC/wiki). A Docker container with all installed code will also be made available.
+to the required MAP solution). These examples can be used as a template for your own modifications and give some indication of how fast your own algorithm is. In addition, you could check the submissions to PETRIC1, more information is on the [PETRIC1](https://github.com/SyneRBI/PETRIC/wiki).
 
 ### Submission via GitHub
 
