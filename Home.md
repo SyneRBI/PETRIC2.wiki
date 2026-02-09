@@ -90,7 +90,7 @@ The spirit of the competition is that the algorithm is a general-purpose algorit
 
 ### Docker image
 
-You can use our docker image with all code pre-installed. See [PETRIC2/readme#organiser-setup](https://github.com/SyneRBI/PETRIC2/?tab=readme-ov-file#organiser-setup).
+You can use our docker image with all code pre-installed. See [[PETRIC2/readme, section organiser-setup|https://github.com/SyneRBI/PETRIC2/?tab=readme-ov-file#organiser-setup]].
 
 ### Examples
 We provide several examples in https://github.com/SyneRBI/PETRIC2/ called `main_*.py` (note that `main_OSEM.py` would clearly not converge
