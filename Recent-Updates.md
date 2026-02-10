@@ -1,5 +1,10 @@
 Here you find the recent updates of our challenge:
 
+## 10 February 2026
+
+- The final 2 new data-sets are available [NeuroLF_Esser_Dataset](https://petric.tomography.stfc.ac.uk/2/data/files/NeuroLF_Esser_Dataset/) and [Siemens_Vision600_thorax](https://petric.tomography.stfc.ac.uk/2/data/files/Siemens_Vision600_thorax/), bootstrapped from PETRIC1 data as before.
+- Reminder: **PETRIC2 closes on 15 February 2026 23:59 (GMT)**. [Submission process](https://github.com/SyneRBI/PETRIC2/wiki#submission-via-github).
+
 ## 25 January 2026
 
 - We've now fixed the GE_DMI4_NEMA_IQ `penalisation_factor.txt` and `reference_image.*`. All other input files remain the same. In the version that was originally uploaded, the penalisation factor was too high and did not correspond to the supplied reference image. 
