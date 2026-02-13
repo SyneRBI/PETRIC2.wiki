@@ -118,7 +118,7 @@ During the challenge, your pushed code will be automatically run and results wil
 
 ### Computational Resources
 
-We will run all reconstruction algorithms on the [STFC cloud computing services](https://www.scd.stfc.ac.uk/Pages/STFC-Cloud-Operations.aspx) platform. Each server will have an AMD EPYC 7452 32-Core CPU and NVIDIA A100-40GB GPU running under Ubuntu 22.04 with CUDA 12.8. Data (e.g. weights of a pre-trained network) can be downloaded before running the reconstruction algorithm but will be limited to 1 GB.
+We will run all reconstruction algorithms on the [STFC cloud computing services](https://www.scd.stfc.ac.uk/Pages/STFC-Cloud-Operations.aspx) platform. Each server will have an AMD EPYC 7452 32-Core CPU, 100 GB RAM, and NVIDIA A100-40GB GPU running under Ubuntu 22.04 with CUDA 12.8. Data (e.g. weights of a pre-trained network) can be downloaded before running the reconstruction algorithm but will be limited to 1 GB.
 
 ### Evaluation
 
