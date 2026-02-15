@@ -112,7 +112,15 @@ Each tag in your repository must contain:
   + Author(s) & affiliation(s)
   + Brief description of your algorithm.
 
-During the challenge, your pushed code will be automatically run and results will be posted on the public [leaderboard]. This also allows you to troubleshoot your code. If you discover problems with our set-up, please [create an "Issue"](https://github.com/SyneRBI/PETRIC2/issues)
+During the challenge, your pushed code will be automatically run and results will be posted on the public [leaderboard]. This also allows you to troubleshoot your code. If you discover problems with our set-up, please [create an "Issue"](https://github.com/SyneRBI/PETRIC2/issues).
+
+> [!TIP]
+> Note that if you have older tags in your repository, you can convert them to branches if you want to keep them. However, please delete any tags that you don't want us to consider as a submission (e.g., go to `<your repo>/tags`, select the old tag and delete).
+
+> [!NOTE]
+> You can force-push/delete/rename as much as you want before the deadline.
+ We recommend using sensible tag names just before submission closes.
+
 
 [leaderboard]: https://petric.tomography.stfc.ac.uk/2/leaderboard/?smoothing=0#timeseries&_smoothingWeight=0
 
