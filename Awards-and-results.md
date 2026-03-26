@@ -6,21 +6,24 @@ Huge congratulations to the following teams:
 
 ## First place: Team Speedy
 <p align="center">
-<img src="TODO" width=800>
+<!--<img src="TODO" width=800>-->
+Hok Shing Wong, Margaret Duff, Georg Schramm, Matthias Ehrhardt
 <br>
 <a href="https://github.com/SyneRBI/PETRIC2-Speedy">Speedy PETRIC 2 contribution</a>
 </p>
 
 ## Second place: Team PATRIC
 <p align="center">
-<img src="TODO" width=800>
+<!--<img src="TODO" width=800>-->
+Patrick Fahy, Zeljko Kereta, Mohammad Golbabaee, Matthias Ehrhardt
 <br>
 <a href="https://github.com/SyneRBI/PETRIC2-PATRIC">PATRIC PETRIC 2 contribution</a>
 </p>
 
 ## Third place: Team Beavers
 <p align="center">
-<img src="TODO" width=800>
+<!--<img src="TODO" width=800>-->
+Maxime Toussaint, Simon Stute, Nasrin Taheri
 <br>
 <a href="https://github.com/SyneRBI/PETRIC2-Beavers">Beavers PETRIC 2 contribution</a>
 </p>
