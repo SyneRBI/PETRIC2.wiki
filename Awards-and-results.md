@@ -4,24 +4,23 @@ Huge congratulations to the following teams:
 
 ## First place: Team Speedy
 <p align="center">
-<img src="https://github.com/user-attachments/assets/9fd58614-a039-458b-8875-0cb8b5bddf7b" width=800>
 Hok Shing Wong, Margaret Duff, Georg Schramm, Matthias Ehrhardt
 <br>
+<img src="https://github.com/user-attachments/assets/9fd58614-a039-458b-8875-0cb8b5bddf7b" width=300><br>
 <a href="https://github.com/SyneRBI/PETRIC2-Speedy">Speedy PETRIC 2 contribution</a>
 </p>
 
 ## Second place: Team PATRIC
 <p align="center">
-<!--<img src="TODO" width=800>-->
-Patrick Fahy, Zeljko Kereta, Mohammad Golbabaee, Matthias Ehrhardt
-<br>
+Patrick Fahy, Zeljko Kereta, Mohammad Golbabaee, Matthias Ehrhardt<br>
+<!--<img src="TODO" width=300><br>-->
 <a href="https://github.com/SyneRBI/PETRIC2-PATRIC">PATRIC PETRIC 2 contribution</a>
 </p>
 
 ## Third place: Team Beavers
 <p align="center">
-<img src="https://github.com/user-attachments/assets/3193eddf-4b7a-4c9f-8250-4362ce22a612" width=800>
-Maxime Toussaint, Simon Stute, Nasrin Taheri
+Maxime Toussaint, Simon Stute, Nasrin Taheri<br>
+<img src="https://github.com/user-attachments/assets/3193eddf-4b7a-4c9f-8250-4362ce22a612" width=300>
 <br>
 <a href="https://github.com/SyneRBI/PETRIC2-Beavers">Beavers PETRIC 2 contribution</a>
 </p>
@@ -29,7 +28,7 @@ Maxime Toussaint, Simon Stute, Nasrin Taheri
 More information is on the [PETRIC 2 leaderboard](https://petric.tomography.stfc.ac.uk/2/leaderboard) and the [[Home page for PETRIC 2|Home]].
 
 ## Award session
-![PETRIC2 award session](https://github.com/user-attachments/assets/9b657a22-6764-47d7-ac46-44f90e346092)
+<img src="https://github.com/user-attachments/assets/9b657a22-6764-47d7-ac46-44f90e346092" width=1000>
 
 Recordings of the PETRIC 2 presentations at the AI-RBI workshop will be available soon.
 
