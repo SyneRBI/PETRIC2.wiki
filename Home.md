@@ -11,6 +11,12 @@
 >
 > Technical support (CoSeC, UKRI STFC): Casper da Costa-Luis, Edoardo Pasca
 
+
+## Awards and results
+
+PETRIC2 has now concluded. Please check our [[dedicated page|awards-and-results]] for the results!
+
+
 ## Overview
 * Develop a PET reconstruction algorithm to estimate a maximum a-posteriori solution (MAP) using the smoothed relative difference prior (RDP) 
 * Phantom data with low count levels from different scanners are available for development
