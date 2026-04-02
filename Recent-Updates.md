@@ -1,5 +1,9 @@
 Here you find the recent updates of our challenge:
 
+## 10 March 2026
+
+- Final [[results & awards announced|awards-and-results]] during the [Symposium on AI & Reconstruction for Biomedical Imaging](https://www.ccpsynerbi.ac.uk/events/airbi/).
+
 ## 10 February 2026
 
 - The final 2 new data-sets are available [NeuroLF_Esser_Dataset](https://petric.tomography.stfc.ac.uk/2/data/files/NeuroLF_Esser_Dataset/) and [Siemens_Vision600_thorax](https://petric.tomography.stfc.ac.uk/2/data/files/Siemens_Vision600_thorax/), bootstrapped from PETRIC1 data as before.
